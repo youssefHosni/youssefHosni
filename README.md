@@ -62,6 +62,19 @@ Computer Vision · Time Series · NLP · Linux · Git · Bash
 ![Followers](https://img.shields.io/github/followers/youssefHosni)
 ![Stars](https://img.shields.io/github/stars/youssefHosni)
 
+<p align="center">
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=youssefHosni&theme=dark&show_icons=true&include_all_commits=true" alt="Youssef Hosni"/>
+</p>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=youssefHosni&&theme=github-compact" alt="Youssef Hosni's github activity graph"/>
+
+<p align="center"> 
+<img src="https://github-profile-trophy.vercel.app/?username=youssefHosni&theme=algolia&column=-1" alt="Youssef Hosni" /></a> </p>
+<hr/>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=youssefHosni&label=Profile%20views&style=for-the-badge" alt="Youssef Hosni"/>
+</p>
+<hr/>
 
 
 
