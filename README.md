@@ -77,8 +77,6 @@ Computer Vision · Time Series · NLP · Linux · Git · Bash
 <hr/>
 
 
-
-
 ## 📊 GitHub Stats
 
 ![Youssef Hosni's GitHub Stats](https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=youssefHosni&show_icons=true&include_all_commits=true&theme=tokyonight)
