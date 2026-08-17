@@ -1,6 +1,6 @@
 # Hi, I’m Youssef Hosni 👋
 
-I work on **data science, machine learning, and applied AI**.  
+I work on **LLMs, Generative AI, Data Science, Machine Learning, and Applied AI**.  
 I build educational open-source projects, write practical articles, and share hands-on ML knowledge for learners and practitioners.
 
 ---
