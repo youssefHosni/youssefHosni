@@ -47,7 +47,7 @@ These are the projects I recommend starting with:
 
 ## 📦 Learning Resources
 
-- 📘 [E-books & Courses](https://youssefhosni.gumroad.com/)
+- 📘 [E-books](https://todatabeyond.com/books) & [Courses](https://todatabeyond.com/courses)
 - 🧭 [Mentoring & Career Guidance](https://topmate.io/youssef_hosni)
 
 ---
